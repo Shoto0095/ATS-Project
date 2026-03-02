@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+langchain
+langchain-huggingface
+aiohttp
+google-generativeai
+langchain-core 
+langchain-community 
+langchain-google-genai 
+pymupdf
+python-docx
+python-multipart
+pydantic
